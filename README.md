@@ -1,2 +1,5 @@
-# site-damien-roulland
-Site personnel de Damien Roulland : Design Humain, soins énergétiques (soin Optima) et harmonisation des lieux.
+# Site personnel de Damien Roulland
+
+Site vitrine : Design Humain, magnétisme et soins énergétiques (soin Optima), harmonisation des lieux.
+
+Domaine : https://damienroulland.fr
