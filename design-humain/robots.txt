@@ -1,0 +1,5 @@
+# Design Humain - robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://hd.damienroulland.fr/sitemap.xml
